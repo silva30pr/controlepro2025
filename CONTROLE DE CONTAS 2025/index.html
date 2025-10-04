@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Controle de Contas</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1><i class="fas fa-wallet icon"></i>Controle de Contas</h1>
+      <button id="toggle-theme"><i class="fas fa-moon"></i> Tema</button>
+    </header>
+
+    <form id="conta-form">
+      <input type="text" id="nome" placeholder="Nome da Conta" required />
+      <input type="number" id="valor" placeholder="Valor (R$)" required />
+      <input type="date" id="data" required />
+      <select id="categoria">
+        <option value="">Categoria</option>
+        <option value="Aluguel">Aluguel</option>
+        <option value="Energia">Energia</option>
+        <option value="Internet">Internet</option>
+        <option value="Outros">Outros</option>
+      </select>
+      <button type="submit"><i class="fas fa-plus-circle"></i> Adicionar</button>
+      <div class="actions">
+        <button type="button" onclick="form.reset()"><i class="fas fa-eraser"></i> Limpar</button>
+        <button type="button" onclick="resetarContas()"><i class="fas fa-trash"></i> Resetar Lista</button>
+      </div>
+    </form>
+
+    <section id="lista-contas">
+      <h2><i class="fas fa-list icon"></i>Contas Adicionadas</h2>
+      <ul id="contas"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
